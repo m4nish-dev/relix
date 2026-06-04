@@ -1,0 +1,29 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 80px;
+}
+
+.logo {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #111;
+  font-weight: 500;
+}
+
+.contact-btn {
+  background: #071126;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+}

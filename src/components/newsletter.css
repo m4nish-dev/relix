@@ -1,0 +1,68 @@
+.newsletter {
+  max-width: 1340px;
+  margin: 80px auto;
+  padding: 0 30px;
+}
+
+.newsletter-box {
+  background: #344660;
+
+  border-radius: 22px;
+
+  padding: 55px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.newsletter-left h2 {
+  color: white;
+  font-size: 34px;
+  font-weight: 700;
+
+  margin-bottom: 10px;
+}
+
+.newsletter-left p {
+  color: rgba(255,255,255,0.85);
+  font-size: 18px;
+}
+
+.newsletter-right {
+  display: flex;
+
+  background: white;
+
+  border-radius: 12px;
+
+  padding: 5px;
+
+  width: 460px;
+}
+
+.newsletter-right input {
+  flex: 1;
+
+  border: none;
+  outline: none;
+
+  padding: 16px;
+
+  font-size: 15px;
+}
+
+.newsletter-right button {
+  border: none;
+
+  background: #344660;
+  color: white;
+
+  padding: 14px 22px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 15px;
+}

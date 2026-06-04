@@ -1,0 +1,39 @@
+.navbar {
+  padding: 25px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 2rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.contact-btn {
+  background: #0d1730;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hero {
+  padding: 80px;
+}
+
+.hero h1 {
+  font-size: 7rem;
+  font-weight: 800;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  max-width: 700px;
+}
