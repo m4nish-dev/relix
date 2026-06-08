@@ -1,0 +1,58 @@
+.about-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 140px 30px 120px;
+  text-align: center;
+}
+
+.about-label {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000b35;
+}
+
+.about-heading {
+  font-size: 78px;
+  font-weight: 700;
+  color: #000b35;
+  margin-top: 18px;
+  margin-bottom: 24px;
+  line-height: 1.1;
+}
+
+.about-subtitle {
+  font-size: 22px;
+  color: #6b7280;
+  margin-bottom: 70px;
+}
+
+.about-content {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.about-content p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #1f2937;
+  margin-bottom: 42px;
+}
+
+@media (max-width: 768px) {
+  .about-page {
+    padding: 100px 20px;
+  }
+
+  .about-heading {
+    font-size: 48px;
+  }
+
+  .about-subtitle {
+    font-size: 18px;
+  }
+
+  .about-content p {
+    font-size: 17px;
+    line-height: 1.7;
+  }
+}
